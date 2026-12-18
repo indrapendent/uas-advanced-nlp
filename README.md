@@ -33,7 +33,7 @@ Repositori ini berisi kode, dataset, hasil evaluasi, dan laporan UAS Advanced NL
 * `UAS_nlp.ipynb` — Notebook Google Colab lengkap (preprocessing, training, dan evaluasi).
 * `data.csv` — Dataset sintetik FAQ *e-commerce* (500 pasang `question` dan `answer`, dibagi 80/10/10).
 * `hasil_evaluasi_ecommerce.csv` — Prediksi kedua model beserta jawaban referensi pada 50 data uji.
-* `Laporan_UAS_Advanced_NLP_Indra_Permana.pdf` — Laporan akhir lengkap beserta grafik visualisasi.
+* `UAS Advanced NLP - Indra Permana - 251012000124.pdf` — Laporan akhir lengkap beserta grafik visualisasi.
 
 ---
 
